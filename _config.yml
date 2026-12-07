@@ -7,11 +7,11 @@
 
 
 # Site Settings
-title                    : Statics Portfolio
+title                    : Portfolio
 name                     : Griffin Cords
 # One line about you. It appears under your name on the home page, and it is
 # what search engines and messaging apps show when someone shares your link.
-description              : "Mechanical engineering student at Cornell. I like making 3d models and I like running."
+description              : "Mechanical engineering student at Cornell. I enjoy CAD and 3d printing."
 
 # Theme and Style
 theme: jekyll-theme-minimal
