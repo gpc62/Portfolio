@@ -11,10 +11,14 @@ imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters
 
 > 📄 **Example page.** Replace all of it with your own project. The Latin text below is
 > filler, here to show what a finished page looks like.
-image: /assets/images/Page1.jpg
-image: /assets/images/Page2.jpg
-image: /assets/images/Page3.jpg
-image: /assets/images/Page4.jpg
+
+![Page 1](/assets/images/Page1.jpg)
+
+![Page 2](/assets/images/Page2.jpg)
+
+![Page 3](/assets/images/Page3.jpg)
+
+![Page 4](/assets/images/Page4.jpg)
 
 
 
