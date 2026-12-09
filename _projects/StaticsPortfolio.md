@@ -39,5 +39,5 @@ The following are my hand calculations and the spreadsheet used to optimize the 
 
 ![Page 6]({{ '/assets/images/6.jpg' | relative_url }})
 
-![Spreadsheet1]({{ '/assets/images/inputs.pdf' | relative_url }})
-![Spreadsheet2](image.png)
+![Spreadsheet1]({{ '/assets/images/image1.png' | relative_url }})
+![Spreadsheet2]({{ '/assets/images/image.png' | relative_url }})
